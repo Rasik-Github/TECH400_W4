@@ -1,0 +1,14 @@
+Sample of Retrieval Results
+============================================================
+Query                Top Doc (BM25)       Score (BM25)   
+------------------------------------------------------------
+"to"    speech_30.txt,            0.0192
+"america strong"     speech_2.txt,            0.5943
+"to bring us"    speech_36.txt,            0.4018
+"white"    speech_49.txt,            0.8017
+"future i"    speech_20.txt,            0.6607
+"new hope i"    speech_15.txt,            1.9264
+"a"     speech_8.txt,            0.0191
+"who have"     speech_3.txt,            0.0368
+"these patriotic men"    speech_22.txt,            3.8741
+"education"    speech_18.txt,            1.1405
